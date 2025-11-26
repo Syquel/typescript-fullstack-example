@@ -1,0 +1,16 @@
+{
+    "name": "@repo/tsconfig-bases",
+    "version": "1.0.0",
+    "description": "Shared TSConfig files",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "peerDependencies": {
+        "@tsconfig/node24": "^24.0.0",
+        "@tsconfig/strictest": "^2.0.5"
+    },
+    "files": [
+        "tsconfig.base.json",
+        "tsconfig.build.json"
+    ]
+}

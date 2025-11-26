@@ -1,0 +1,41 @@
+{
+    "name": "@syquel/example-frontend-analog",
+    "version": "0.0.0",
+    "type": "module",
+    "engines": {
+        "node": ">=20.19.1"
+    },
+    "scripts": {
+        "serve": "vite serve",
+        "build": "vite build",
+        "test": "vitest",
+        "lint": "eslint"
+    },
+    "private": true,
+    "dependencies": {
+        "@angular/common": "^21.0.1",
+        "@angular/core": "^21.0.1",
+        "@angular/forms": "^21.0.1",
+        "@angular/platform-browser": "^21.0.1",
+        "@angular/router": "^21.0.1",
+        "rxjs": "~7.8.2",
+        "tslib": "^2.8.1"
+    },
+    "devDependencies": {
+        "@analogjs/vite-plugin-angular": "^2.1.1",
+        "@analogjs/vitest-angular": "^2.1.1",
+        "@repo/eslint-bases": "workspace:^",
+        "@repo/tsconfig-bases": "workspace:^",
+        "@tailwindcss/vite": "^4.1.17",
+        "angular-eslint": "^21.0.1",
+        "eslint": "catalog:",
+        "jsdom": "^22.1.0",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^4.1.17",
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.48.0",
+        "vite": "^7.2.4",
+        "vite-tsconfig-paths": "^4.3.2",
+        "vitest": "^4.0.14"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "extends": [
+        "@repo/tsconfig-bases/tsconfig.base.json",
+        "@tsconfig/node24"
+    ],
+    "include": [
+        "./src/**/*"
+    ]
+}

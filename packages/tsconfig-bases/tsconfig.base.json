@@ -1,0 +1,13 @@
+{
+    "extends": [
+        "@tsconfig/strictest"
+    ],
+    "compilerOptions": {
+        "outDir": "${configDir}/tsc-out",
+        "sourceMap": true,
+        "allowSyntheticDefaultImports": true,
+        "composite": true,
+        "forceConsistentCasingInFileNames": true,
+        "verbatimModuleSyntax": true
+    }
+}
